@@ -8,7 +8,7 @@
     content="Dr. George Close - Machine Learning Researcher specialising in speech and audio. Member of Technical Staff on the Audio team at Zyphra, building large-scale text-to-speech and audio foundation models.">
   <meta name="author" content="George Close">
   <meta name="keywords"
-    content="George Close, text-to-speech, TTS, audio foundation models, ZONOS, machine learning, speech processing, speech enhancement, ASR, Zyphra, deep learning, audio">
+    content="George Close, text-to-speech, TTS, audio foundation models, ZONOS, ZONOS2, ZONOS3-Mini, voice cloning, machine learning, speech processing, speech enhancement, ASR, Zyphra, deep learning, audio">
 
   <!-- Open Graph / social cards -->
   <meta property="og:type" content="profile">
@@ -37,7 +37,11 @@
     audio. He is a Member of Technical Staff on the Audio team at Zyphra, where
     he builds large-scale text-to-speech and audio foundation models, including
     the ZONOS family of TTS systems, working across model architecture, data
-    pipelines and evaluation. He holds a PhD in Computer Science from the
+    pipelines and evaluation. He is a co-author of the ZONOS2 Technical Report
+    (2026, arXiv:2606.24320) and the ZONOS3-Mini Technical Report (2026,
+    arXiv:2611.16525). ZONOS3-Mini is an open-weight (Apache 2.0) text-to-speech
+    model with zero-shot voice cloning that runs in real time on a laptop or
+    phone. He holds a PhD in Computer Science from the
     University of Sheffield (thesis: "Perceptually Motivated Speech
     Enhancement") and a first-class BSc in Computer Science from Cardiff
     University. His published research covers neural speech enhancement, speech
@@ -128,8 +132,12 @@
         I am a machine learning researcher specialising in speech and audio. I am currently a Member of
         Technical Staff on the Audio team at <a target="_blank" rel="noopener" href="https://zyphra.com">Zyphra</a>,
         where I help build large-scale text-to-speech and audio foundation models — including the
-        <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2606.24320">ZONOS</a> family of TTS
-        systems — working across model architecture, data pipelines and evaluation.
+        ZONOS family of TTS systems — working across model architecture, data pipelines and evaluation.
+        Most recently I co-authored
+        <a target="_blank" rel="noopener" href="https://www.zyphra.com/our-work/zonos3-mini">ZONOS3-Mini</a>,
+        a compact open-weight TTS model with zero-shot voice cloning that runs in real time on a laptop or
+        phone, and <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2606.24320">ZONOS2</a>, an
+        8B-parameter mixture-of-experts TTS model.
       </p>
       <p>
         I take ideas from research all the way to production: training and shipping models at scale on
@@ -202,7 +210,7 @@
         <li>
           <span class="time-when">Sep 2025 — Present</span>
           <span class="time-what"><strong>Member of Technical Staff @ Zyphra</strong><br>San Francisco, CA, USA
-            <span class="time-desc">Research and development on ZONOS, a large-scale text-to-speech model - spanning model architecture, data pipelines and evaluation.</span></span>
+            <span class="time-desc">Research and development on the ZONOS family of text-to-speech models - ZONOS2 (8B mixture-of-experts) and ZONOS3-Mini (compact, real-time on-device, zero-shot voice cloning) - spanning model architecture, data pipelines and evaluation.</span></span>
         </li>
         <li>
           <span class="time-when">Nov 2024 — Sep 2025</span>
@@ -243,6 +251,29 @@
       </p>
 
       <ul class="pubs">
+        <li class="pub">
+          <h3>ZONOS3-Mini Technical Report</h3>
+          <p class="authors">Gabriel Clark, Sofian Mejjoute, <u>George Close</u>, Beren Millidge</p>
+          <p class="venue"><span class="badge">2026</span> Zyphra Technical Report</p>
+          <p class="links">
+            <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2611.16525">arXiv</a>
+            <a target="_blank" rel="noopener" href="https://huggingface.co/Zyphra/ZONOS3-Mini">Hugging Face</a>
+            <a target="_blank" rel="noopener" href="https://github.com/Zyphra/ZONOS3-Mini">GitHub</a>
+            <a target="_blank" rel="noopener" href="https://www.zyphra.com/our-work/zonos3-mini">Blog Post</a>
+            <button class="abstract-btn" onclick="toggleAbstract(16, this)">Show Abstract</button>
+          </p>
+          <div id="abstract16" class="abstract">
+            ZONOS3-Mini is an ultra-compact, ultra-fast, zero-shot voice-cloning TTS model. The model can run in
+            real time on a laptop or smartphone. For its latency and size, it achieves state-of-the-art accuracy
+            and cloning fidelity. To achieve this we propose a latent MoE backbone with only 886M parameters
+            (100M active per token) and a new audio codec, Zyphra Audio Codec 1 (ZAC-1), which represents
+            44.1 kHz audio at a 15 Hz frame rate. On the new ZTTS2-Eval benchmark, ZONOS3-Mini reaches a 6.71%
+            macro-average WER over 55 language sets (35 clean and 20 in the wild), which is competitive with
+            larger and slower state-of-the-art models. We release the model weights, inference, and training
+            code.
+          </div>
+        </li>
+
         <li class="pub">
           <h3>ZONOS2 Technical Report</h3>
           <p class="authors">Gabriel Clark, Sofian Mejjoute, Mohamed Osman, <u>George Close</u>, Beren Millidge</p>
